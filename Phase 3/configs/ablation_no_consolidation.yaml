@@ -1,0 +1,3 @@
+# configs/ablation_no_consolidation.yaml
+training:
+  consolidation_threshold: 99999  # Never trigger

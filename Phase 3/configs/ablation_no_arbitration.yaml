@@ -1,0 +1,3 @@
+# configs/ablation_no_arbitration.yaml
+agent:
+  fixed_alpha: 0.5  # Disable learned gating

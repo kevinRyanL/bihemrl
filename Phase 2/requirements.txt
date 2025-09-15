@@ -1,0 +1,8 @@
+torch>=2.0
+gymnasium>=0.28
+numpy
+matplotlib
+tqdm
+pyyaml
+wandb  # optional for logging
+pytest

@@ -1,0 +1,3 @@
+# configs/ablation_single_hemisphere.yaml
+agent:
+  use_only_rh: true
